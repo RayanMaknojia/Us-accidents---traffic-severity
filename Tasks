@@ -3,13 +3,13 @@ Final project: pick a pack 📦 (react with 🅰️ 🅱️ or 🅲, first come 
 Starter notebooks are in the repo (01_clustering, 02_outlier_detection, 03_feature_selection, 04_classification_tuning).
 Section 0 is the same in all four. Don't edit it. Work only in your own section and put your name on the Owner line.
 
-🅰️ PACK A
+🅰️ PACK A - Rayan
 • Clustering: K-Means (elbow + silhouette to pick k)
 • Outliers: Isolation Forest
 • Classifier: Random Forest + RandomizedSearchCV
 • Shared: README, repo cleanup, and the final "Restart & run all" check of every notebook in Colab (-30 if anything doesn't run)
 
-🅱️ PACK B
+🅱️ PACK B - Riya 
 • Clustering: DBSCAN (k-distance plot to pick eps)
 • Outliers: Local Outlier Factor
 • Classifier: Logistic Regression + GridSearchCV
