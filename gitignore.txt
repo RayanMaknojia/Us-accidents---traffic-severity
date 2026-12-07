@@ -1,0 +1,8 @@
+# Data cache created by Section 0 of every notebook
+accidents_500k_clean.pkl
+*.csv
+
+# Jupyter / OS clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
