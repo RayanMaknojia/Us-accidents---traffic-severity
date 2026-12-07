@@ -8,7 +8,7 @@ outlier detection, feature selection and hyperparameter tuning.
 ## Repository structure
 | Notebook | Content |
 |---|---|
-| `EDA_notebook.ipynb` | Deliverable 2: EDA, data quality, preprocessing (Section 7: scaling, encoding, PCA check) |
+| `sub2 analysis/EDA_notebook.ipynb` | Deliverable 2: EDA, data quality, preprocessing (Section 7: scaling, encoding, PCA check) |
 | `01_clustering.ipynb` | Cluster analysis (one algorithm per team member) and comparison |
 | `02_outlier_detection.ipynb` | Outlier detection (one algorithm per team member), agreement, keep/remove decision |
 | `03_feature_selection.ipynb` | Feature ranking and model with vs without feature selection |
@@ -17,6 +17,8 @@ outlier detection, feature selection and hyperparameter tuning.
 Every final notebook starts with the same **Section 0 (shared setup)**: data download, cleaning, preprocessing
 (imputation, scaling, one-hot encoding fit on the training years only) and the time-based split
 (train 2016-2021, test 2022-2023). Each notebook can therefore be run on its own, in any order.
+
+`work/` holds each member's working copies; the four notebooks above are the merged, graded versions.
 
 ## How to run (Google Colab)
 1. Open a notebook in Colab (*File > Open notebook > GitHub*, paste the repository URL, or upload the `.ipynb`).
